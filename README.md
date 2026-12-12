@@ -27,7 +27,7 @@ filesystem drivers
         RedSea will probably never be implemented into the 32 bit flavor of RABBIX since King Terry made it exclusively for 64 bits, sorry!
 
 BOOTLOADER SUPPORT:
-currently the only thing that Rabbix 0.01 supports is 32 bit GRUB, however contributers can do whatever and add support for other bootloaders
+currently the only thing that Rabbix 0.01 supports is GRUB with multiboot2
 
 X86-64 FLAVOR
     right now the version with the most priority is the regular 32 bit x86 kernel, x96-64 support will lag behind in terms of features upon release since the 32 bit version is of the highest priority.
