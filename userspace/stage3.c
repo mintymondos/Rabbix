@@ -37,17 +37,6 @@ void kernel_main(uint32_t magic, uint32_t mbi_addr) {
     gdt_init();
     idtinit();
     pmminit(mbi_addr);
-    uint32_t startfree = allocframe();
-    uint32_t a = allocframe();
-    uint32_t b = allocframe();
-    uint32_t c = allocframe();
-    kprintf("start=%u a=%x b=%x c=%x\n", startfree, a, b, c);
-    freeframe(a);
-    freeframe(b);
-    freeframe(c);
-    kprintf("totalframes=%u\n", totalframes());
-    kprintf("freeframes=%u\n", freeframes());
-    kprintf("[stage3.c] passed frame allocation\n");
     pic_remap();
     pit_init(100);
     keyboard_init();
