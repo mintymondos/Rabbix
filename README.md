@@ -1,26 +1,27 @@
 
-Rabbix is an x86 UNIX like monolithic kernel built to be (partially) Linux compatibls
+=================
+The RABBIX Kernel
+=================
+The RABBIX Kernel is a 32/64 bit monolithic UNIX like kernel designed to support as much (x86) hardware as possible (and to be atleast partially Linux compatible!)
 
 current (x86) 32bit-flavor version: 0.01
+current (x86) 64bit-flavor version: 0.00 (not indev yet, will be when 32bit-flavor released)
 
 BUILD INFO:
-    to install dependencies and other shit, run ./build-cross.sh
+    to install dependencies and other stuff, run ./build-cross.sh
     then after, build the kernel itself, run ./rub.sh
 
-    If you are trying to build the kernel on windows, sorry not sorry you need WSL or Linux on your computer (I'd recommend Linux Mint)
-
-explanation for some things 
 filesystem drivers
-    Rabbix will eventually (or does depending on the FS) support the following filesystems 
+    Rabbix will eventually support the following filesystems 
         - fat12 [WIP]
         - fat16 [WIP]
         - fat32 [WIP]
+        - exfat [VERY WIP!!!!!!!]
         - ext2 [WIP]
         - ext3 [WIP]
-        - ext4 [NO SHIT ITS STILL WIP!!!!]
-        - exfat [VERY WIP!!!!!!!]
+        - ext4 [WIP]
+        - NTFS [who do i look like? microslop? WIP]
         - redsea [WIP] (long live King Terry the Terrible)
-    this list is definitely subject to change as time goes on, however, no filesystem will ever be dropped from support as to not break userspace.
 
     - a note on RedSea
         RedSea will probably never be implemented into the 32 bit flavor of RABBIX since King Terry made it exclusively for 64 bits, sorry!
