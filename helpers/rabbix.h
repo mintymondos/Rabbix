@@ -1,0 +1,2 @@
+void printrabbix();
+void printbunny();
