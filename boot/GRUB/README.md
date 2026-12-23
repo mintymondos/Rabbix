@@ -1,1 +1,1 @@
-you don't necessarily NEED grub multiboot2 but its recommended for the 32 bit RABBIX Flavor
+you don't necessarily NEED grub but its recommended since userspace/stage3.c heavily depends on multiboot2

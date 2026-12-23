@@ -8,6 +8,7 @@
 #include "../arch/i386/gdt.h"
 #include "../arch/i386/idt.h"
 #include "../arch/i386/multiboot2.h"
+#include "../arch/i386/paging.h"
 
 #include "../helpers/kprintf.h"
 #include "../helpers/panic.h"
@@ -28,18 +29,20 @@ void kernel_main(uint32_t magic, uint32_t mbi_addr) {
 
     for (uint32_t i = 0; i < count; i++) {
         struct mb2mmapentry *e = (struct mb2mmapentry *)(entries + i * tag->entrysize);
-        kprintf("[stage3.c] base=%x:%x len=%x:%x type=%u\n",
-                (uint32_t)(e->address >> 32), (uint32_t)e->address,
-                (uint32_t)(e->len >> 32), (uint32_t)e->len,
-                e->type);
     }
     serialinit();
-    gdt_init();
+    gdtinit();
     idtinit();
     pmminit(mbi_addr);
-    pic_remap();
-    pit_init(100);
+    uint32_t startfree = allocframe();
+    kprintf("start=%u\n", startfree);
+    kprintf("totalframes=%u\n", totalframes());
+    kprintf("freeframes=%u\n", freeframes());
+    kprintf("[stage3.c] passed frame allocation\n");
+    picremap();
+    pitinit(100);
     keyboard_init();
+    paginginit();
     terminal_setcolor(bannercolor);
     kprintf("welcome to %s!\n", distroname);
     terminal_setcolor(7);

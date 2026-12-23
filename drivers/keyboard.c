@@ -155,9 +155,9 @@ static void kbd_handler(struct regs *r) {
         int_to_string(lincode, code_str);
         int_to_string(value, value_str);
 
-        serialwritestring(code_str);
-        serialwritestring(value_str);
-        serialwritestring("\n");
+        kprintf(code_str);
+        kprintf(value_str);
+        kprintf("_");
     }
 }
 

@@ -1,6 +1,9 @@
 
-int drive = 0;
-
+enum drive {
+    ide;
+    ahci;
+    nvme;
+}
 void drivedet() {
 
 }

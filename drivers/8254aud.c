@@ -2,13 +2,11 @@
 #include "io.h"
 void setchannel0() {
     outb(0x42, 0x36);
-
 }
 
 
 void setchannel2() {
     outb (0x42, 0xB6);
-    
 }
 // kills the EVIL AND NOT SILLY speaker (it disables sound)
 

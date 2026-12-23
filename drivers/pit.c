@@ -31,7 +31,7 @@ void sleep(uint32_t ms) {
     }
 }
 
-void pit_init(uint32_t hz) {
+void pitinit(uint32_t hz) {
     if (hz == 0) return;
     freq = hz;
     ms_per_tick = 1000 / hz;

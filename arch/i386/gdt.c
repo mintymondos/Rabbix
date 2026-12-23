@@ -63,7 +63,7 @@ static void gdt_set_gate(int num, uint32_t base, uint32_t limit, uint8_t access,
     gdt[num].granularity = ((limit >> 16) & 0x0F) | (flags & 0xF0);
     gdt[num].access = access;
 }
-void gdt_init(void) {
+void gdtinit(void) {
     gdt_set_gate(0, 0, 0, 0, 0);
     gdt_set_gate(1, 0, 0xFFFFFFFF, 0x9A, 0xCF);
     gdt_set_gate(2,	0, 0xFFFFFFFF, 0x92, 0xCF);

@@ -7,7 +7,7 @@ uint16_t port;
 static void io_wait(void) {
     outb(0x80, 0);
 }
-void pic_remap(void) {
+void picremap(void) {
     outb(0x20, 0x11);
     io_wait();
     outb(0xA0, 0x11);
