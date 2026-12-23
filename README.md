@@ -5,7 +5,7 @@ The RABBIX Kernel
 The RABBIX Kernel is a 32/64 bit monolithic UNIX like kernel designed to support as much (x86) hardware as possible (and to be atleast partially Linux compatible!)
 
 current (x86) 32bit-flavor version: 0.01
-current (x86) 64bit-flavor version: 0.00 (not indev yet, will be when 32bit-flavor released)
+current (x86) 64bit-flavor version: 0.00 (not indev yet, will be when the 32-bit flavor is released)
 
 BUILD INFO:
     to install dependencies and other stuff, run ./build-cross.sh
