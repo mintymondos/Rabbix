@@ -22,7 +22,8 @@ void paginginit() {
             }
             else {
                 pagetable[t][i] = address | 3u;
-            }        }
+            }
+        }
         pagedir[t] = ((uintptr_t)pagetable[t]) | 3u;
     }
     loadPageDirectory((unsigned int *)pagedir);
