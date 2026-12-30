@@ -1,9 +1,9 @@
 
-enum drive {
-    ide;
-    ahci;
-    nvme;
-}
+enum {
+    ide,
+    ahci,
+    nvme
+} drive;
 void drivedet() {
 
 }

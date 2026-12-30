@@ -22,6 +22,6 @@ EXCEPT for the return 1; */
 const char *distroname = "Rabbix"; // your distro's name
 int bannercolor = 15; // set this to a number between 1 and 15 (if its set to 0 your distribution's banner will look as if its not there!)
 int init_us(void) {
-    play_fkgl();
+    play_weez();
     return 1;
 }

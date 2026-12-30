@@ -1,7 +1,8 @@
 #include <stdint.h>
 #include "../drivers/8025.h"
 #include "../drivers/serial.h"
-#include "../drivers/keyboard.h"
+
+#include "../drivers/io/keyboard.h"
 
 #include "../drivers/pic.h"
 #include "../drivers/pit.h"

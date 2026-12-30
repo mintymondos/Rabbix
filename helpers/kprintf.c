@@ -51,6 +51,9 @@ static void print_signed(int32_t n) {
     }
 }
 
+// dude wtf i completely forgot which character codes do what
+// im so fucking scared /gif
+// hopefully i labelled them right
 void kprintf(const char *fmt, ...) {
     va_list ap;
     va_start(ap, fmt);
@@ -65,30 +68,30 @@ void kprintf(const char *fmt, ...) {
             }
             const char *s;
             switch (fmt[i]) {
-                case 'c':
+                case 'c': // character
                     kpc((char)va_arg(ap, int));
                     break;
-                case 's':
+                case 's': // string
                     s = va_arg(ap, const char *);
                     if (s == NULL) {
                         s = "(null)";
                     }
                     kps(s);
                     break;
-                case 'd':
+                case 'd': // signed decimal
                     print_signed(va_arg(ap, int32_t));
                     break;
-                case 'u':
+                case 'u': //unsigned decimal
                     print_unsigned(va_arg(ap, uint32_t), 10);
                     break;
-                case 'x':
+                case 'x': // unsigned hexadecimal
                     print_unsigned(va_arg(ap, uint32_t), 16);
                     break;
-                case 'p':
+                case 'p': // addresses
                     kps("0x");
                     print_unsigned((uint32_t)(uintptr_t)va_arg(ap, void *), 16);
                     break;
-                case '%':
+                case '%': // percentage
                     kpc('%');
                     break;
                 default:

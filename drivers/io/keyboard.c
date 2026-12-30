@@ -1,9 +1,9 @@
-#include "io.h"
-#include "pic.h"
+#include "../io.h"
+#include "../pic.h"
 #include "keyboard.h"
-#include "serial.h"
-#include "../arch/i386/irq.h"
-#include "../helpers/kprintf.h"
+#include "../serial.h"
+#include "../../arch/i386/irq.h"
+#include "../../helpers/kprintf.h"
 #include <stdint.h>
 #include <stdbool.h>
 #include <stddef.h>
@@ -149,14 +149,14 @@ static void kbd_handler(struct regs *r) {
     if (lincode != KEY_RESERVED) {
         push_event(EV_KEY, lincode, value);
 
-        char code_str[16];
-        char value_str[16];
+        char codestr[16];
+        char valuestr[16];
 
-        int_to_string(lincode, code_str);
-        int_to_string(value, value_str);
+        int_to_string(lincode, codestr);
+        int_to_string(value, valuestr);
 
-        kprintf(code_str);
-        kprintf(value_str);
+        kprintf(codestr);
+        kprintf(valuestr);
         kprintf("_");
     }
 }
