@@ -24,7 +24,8 @@ filesystem drivers
         - redsea [WIP] (long live King Terry the Terrible)
 
     - a note on RedSea
-        RedSea will probably never be implemented into the 32 bit flavor of RABBIX since King Terry made it exclusively for 64 bits, sorry!
+        RedSea will probably never be implemented into the 32 bit flavor of RABBIX.
+update: RedSea filesystem support will be added into the 32 bit RABBIX flavor
 
 BOOTLOADER SUPPORT:
 currently the only thing that Rabbix 0.01 supports is 32 bit GRUB, however contributers can do whatever and add support for other bootloaders
